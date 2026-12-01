@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetherisMC — Il Network Minecraft Italiano</title>
+  <link rel="icon" type="image/png" href="netherismc_cutout.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient macOS Aurora Background -->
+  <div class="bg-aurora" aria-hidden="true">
+    <div class="aurora-blob blob-1"></div>
+    <div class="aurora-blob blob-2"></div>
+    <div class="aurora-blob blob-3"></div>
+  </div>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar-wrap">
+    <nav class="navbar">
+      <a href="#home" class="nav-brand">
+        <img src="netherismc_cutout.png" alt="NetherisMC" />
+        <span>NetherisMC</span>
+      </a>
+      <div class="nav-links">
+        <a href="#modalita">Modalità</a>
+        <a href="#caratteristiche">Caratteristiche</a>
+        <a href="#staff">Staff</a>
+        <a href="#regole">Regole</a>
+      </div>
+      <button class="nav-cta" id="nav-coming-soon">
+        <span class="status-dot soon"></span>
+        <span>In arrivo</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-inner reveal">
+        <div class="hero-pill">
+          <span class="status-dot soon"></span>
+          <span>In arrivo • Java 1.20.4 – 1.21+</span>
+        </div>
+
+        <div class="hero-logo-wrap">
+          <img src="netherismc_cutout.png" alt="NetherisMC Logo" class="hero-logo" />
+        </div>
+
+        <h1>
+          L'esperienza Minecraft<br />
+          <span class="gradient-text">portata al livello successivo.</span>
+        </h1>
+
+        <p class="hero-sub">
+          Prestazioni estreme, modalità curate nei minimi dettagli e una community italiana attiva ogni giorno. Entra ora senza lag.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn-primary" id="hero-coming-soon">
+            <span>IP: In arrivo</span>
+          </button>
+          <a href="#modalita" class="btn-glass">Esplora le Modalità</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Grid Features -->
+    <section id="caratteristiche" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">INFRASTRUTTURA</span>
+        <h2>Progettato per la fluidità.</h2>
+        <p>Hardware dedicato in Europa e plugin ottimizzati per garantire 20 TPS costanti.</p>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card bento-wide reveal">
+          <div class="bento-icon">⚡</div>
+          <h3>Ping Ultra-Basso (18ms)</h3>
+          <p>Server ospitati su nodi ad alta frequenza con protezione Anti-DDoS L7 integrata per un PvP reattivo e zero lag.</p>
+        </div>
+        <div class="bento-card reveal">
+          <div class="bento-icon">🛡️</div>
+          <h3>Anti-Cheat Avanzato</h3>
+          <p>Rilevamento intelligente in tempo reale per partite sempre eque.</p>
+        </div>
+        <div class="bento-card reveal">
+          <div class="bento-icon">🎁</div>
+          <h3>Eventi Settimanali</h3>
+          <p>Tornei, KOTH e boss fight con premi esclusivi ogni weekend.</p>
+        </div>
+        <div class="bento-card bento-wide reveal">
+          <div class="bento-icon">💎</div>
+          <h3>Economia Bilanciata &amp; Zero Pay-to-Win</h3>
+          <p>Ogni oggetto dello Store è pensato per supportare il server senza rovinare la competizione.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modalità -->
+    <section id="modalita" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">MODALITÀ</span>
+        <h2>Scegli la tua avventura.</h2>
+        <p>Mondi unici, meccaniche custom e progressione continua.</p>
+      </div>
+
+      <div class="cards-2">
+        <article class="glass-card reveal">
+          <div class="card-badge">IN ARRIVO</div>
+          <div class="card-emoji">⚔️</div>
+          <h3>SMP</h3>
+          <p>Sopravvivenza multiplayer pura e potenziata: terreni protetti, economia tra giocatori, eventi e community attiva.</p>
+          <ul class="card-list">
+            <li>Claim intuitivi per proteggere la tua base</li>
+            <li>Economia bilanciata e aste</li>
+            <li>Eventi e sfide settimanali</li>
+          </ul>
+        </article>
+
+        <article class="glass-card reveal">
+          <div class="card-badge">IN ARRIVO</div>
+          <div class="card-emoji">🛏️</div>
+          <h3>Bedwars</h3>
+          <p>Difendi il tuo letto, raccogli risorse sulle isole e distruggi gli avversari in partite rapide e competitive.</p>
+          <ul class="card-list">
+            <li>Modalità Solo, Duo e Squad</li>
+            <li>Mappe custom fluide e bilanciate</li>
+            <li>Classifiche e statistiche stagionali</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Staff -->
+    <section id="staff" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow">TEAM</span>
+        <h2>Lo Staff dietro al progetto.</h2>
+      </div>
+      <div class="staff-grid">
+        <div class="staff-card reveal">
+          <div class="staff-icon">👑</div>
+          <h3>Founder</h3>
+          <span class="role-tag owner">Owner &amp; Dev</span>
+          <p>Infrastruttura, sviluppo plugin custom e direzione del network.</p>
+        </div>
+        <div class="staff-card reveal">
+          <div class="staff-icon">🛡️</div>
+          <h3>Admin</h3>
+          <span class="role-tag admin">Amministrazione</span>
+          <p>Gestione eventi, bilanciamento e supporto avanzato.</p>
+        </div>
+        <div class="staff-card reveal">
+          <div class="staff-icon">⚔️</div>
+          <h3>Moderatori</h3>
+          <span class="role-tag mod">Moderazione</span>
+          <p>Controllo chat, segnalazioni e assistenza ai giocatori.</p>
+        </div>
+        <div class="staff-card reveal">
+          <div class="staff-icon">🧱</div>
+          <h3>Builders</h3>
+          <span class="role-tag builder">Architetti</span>
+          <p>Creazione di lobby, mappe PvP e dungeon stagionali.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Regolamento -->
+    <section id="regole" class="section">
+      <div class="rules-box reveal">
+        <div class="section-head" style="text-align:left; margin-bottom: 24px;">
+          <span class="eyebrow">REGOLAMENTO</span>
+          <h2>Regole della Community</h2>
+        </div>
+        <div class="rules-grid">
+          <div class="rule-item"><span>01</span><div><strong>Niente Hack o Cheat</strong><p>Vietato l'uso di client modificati, autoclicker, x-ray o macro.</p></div></div>
+          <div class="rule-item"><span>02</span><div><strong>Rispetto in Chat</strong><p>Vietati insulti, spam, razzismo e pubblicità di altri server.</p></div></div>
+          <div class="rule-item"><span>03</span><div><strong>Niente Griefing su Claim</strong><p>Rispetta le proprietà altrui e non sfruttare bug.</p></div></div>
+          <div class="rule-item"><span>04</span><div><strong>Segnala i Bug</strong><p>Contatta subito lo Staff se trovi un problema tecnico.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="netherismc_cutout.png" alt="NetherisMC" />
+        <span>NetherisMC © 2026 — Non affiliato con Mojang AB.</span>
+      </div>
+      <button class="footer-ip" id="footer-coming-soon">IP: In arrivo</button>
+    </div>
+  </footer>
+
+  <!-- macOS-style Notification Pill -->
+  <div class="toast-wrap" id="toast-wrap"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
